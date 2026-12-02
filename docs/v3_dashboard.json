@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-02T12:40:56.609464+00:00",
+  "generated_at": "2026-12-02T13:15:39.262108+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1111.68,
-  "total_pnl_pct": -3.71,
+  "total_pnl": -1120.49,
+  "total_pnl_pct": -3.74,
   "account": {
-    "equity": 28815.2,
+    "equity": 28806.39,
     "cash": 105.37,
-    "invested": 28709.83,
+    "invested": 28701.02,
     "invested_pct": 99.63,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -6.28,
+    "drawdown_pct": -6.3,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 20.72,
-    "distance_to_kill_pct": 23.72,
+    "distance_to_halt_pct": 20.7,
+    "distance_to_kill_pct": 23.7,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -63,10 +63,10 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9329.74,
-      "actual_weight_pct": 32.38,
+      "market_value": 9323.44,
+      "actual_weight_pct": 32.37,
       "target_weight_pct": 33.33,
-      "drift_pct": -0.96,
+      "drift_pct": -0.97,
       "sleeves": {
         "gated_qqq": 0.333333
       },
@@ -75,7 +75,7 @@
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5175.94,
+      "market_value": 5175.03,
       "actual_weight_pct": 17.96,
       "target_weight_pct": 20.0,
       "drift_pct": -2.04,
@@ -87,7 +87,7 @@
     {
       "symbol": "BIL",
       "qty": 46.0,
-      "market_value": 4204.4,
+      "market_value": 4203.94,
       "actual_weight_pct": 14.59,
       "target_weight_pct": 10.0,
       "drift_pct": 4.59,
@@ -100,9 +100,9 @@
       "symbol": "AGG",
       "qty": 40.0,
       "market_value": 3810.8,
-      "actual_weight_pct": 13.22,
+      "actual_weight_pct": 13.23,
       "target_weight_pct": 13.33,
-      "drift_pct": -0.11,
+      "drift_pct": -0.1,
       "sleeves": {
         "balanced": 0.133333
       },
@@ -111,10 +111,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1643.4,
-      "actual_weight_pct": 5.7,
+      "market_value": 1647.0,
+      "actual_weight_pct": 5.72,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.13,
+      "drift_pct": -0.12,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -123,7 +123,7 @@
     {
       "symbol": "XLE",
       "qty": 25.0,
-      "market_value": 1597.25,
+      "market_value": 1596.75,
       "actual_weight_pct": 5.54,
       "target_weight_pct": 5.83,
       "drift_pct": -0.29,
@@ -135,20 +135,20 @@
     {
       "symbol": "XLK",
       "qty": 9.0,
-      "market_value": 1475.1,
-      "actual_weight_pct": 5.12,
+      "market_value": 1472.86,
+      "actual_weight_pct": 5.11,
       "target_weight_pct": 0.0,
-      "drift_pct": 5.12,
+      "drift_pct": 5.11,
       "sleeves": {},
       "in_target": false
     },
     {
       "symbol": "VLUE",
       "qty": 8.0,
-      "market_value": 1473.2,
+      "market_value": 1471.2,
       "actual_weight_pct": 5.11,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.72,
+      "drift_pct": -0.73,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -176,9 +176,9 @@
     "last_rebalance_date": "2026-10-30"
   },
   "health": {
-    "last_run_utc": "2026-12-02T12:40:56.609464+00:00",
+    "last_run_utc": "2026-12-02T13:15:39.262108+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-02 07:40 -05:00 (next open 2026-12-02 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
+    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-02 08:15 -05:00 (next open 2026-12-02 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
     "price_source": "alpaca-iex",
     "expected_symbols": [
       "XLE",
