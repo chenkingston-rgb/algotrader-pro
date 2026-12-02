@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-02T11:58:48.888697+00:00",
+  "generated_at": "2026-12-02T12:40:56.609464+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1124.87,
-  "total_pnl_pct": -3.76,
+  "total_pnl": -1111.68,
+  "total_pnl_pct": -3.71,
   "account": {
-    "equity": 28802.01,
+    "equity": 28815.2,
     "cash": 105.37,
-    "invested": 28696.64,
+    "invested": 28709.83,
     "invested_pct": 99.63,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -6.32,
+    "drawdown_pct": -6.28,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 20.68,
-    "distance_to_kill_pct": 23.68,
+    "distance_to_halt_pct": 20.72,
+    "distance_to_kill_pct": 23.72,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -63,10 +63,10 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9314.06,
-      "actual_weight_pct": 32.34,
+      "market_value": 9329.74,
+      "actual_weight_pct": 32.38,
       "target_weight_pct": 33.33,
-      "drift_pct": -1.0,
+      "drift_pct": -0.96,
       "sleeves": {
         "gated_qqq": 0.333333
       },
@@ -75,7 +75,7 @@
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5171.46,
+      "market_value": 5175.94,
       "actual_weight_pct": 17.96,
       "target_weight_pct": 20.0,
       "drift_pct": -2.04,
@@ -87,10 +87,10 @@
     {
       "symbol": "BIL",
       "qty": 46.0,
-      "market_value": 4204.17,
-      "actual_weight_pct": 14.6,
+      "market_value": 4204.4,
+      "actual_weight_pct": 14.59,
       "target_weight_pct": 10.0,
-      "drift_pct": 4.6,
+      "drift_pct": 4.59,
       "sleeves": {
         "rotation": 0.1
       },
@@ -100,9 +100,9 @@
       "symbol": "AGG",
       "qty": 40.0,
       "market_value": 3810.8,
-      "actual_weight_pct": 13.23,
+      "actual_weight_pct": 13.22,
       "target_weight_pct": 13.33,
-      "drift_pct": -0.1,
+      "drift_pct": -0.11,
       "sleeves": {
         "balanced": 0.133333
       },
@@ -111,10 +111,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1644.39,
-      "actual_weight_pct": 5.71,
+      "market_value": 1643.4,
+      "actual_weight_pct": 5.7,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.12,
+      "drift_pct": -0.13,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -123,22 +123,10 @@
     {
       "symbol": "XLE",
       "qty": 25.0,
-      "market_value": 1598.5,
-      "actual_weight_pct": 5.55,
+      "market_value": 1597.25,
+      "actual_weight_pct": 5.54,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.28,
-      "sleeves": {
-        "rotation": 0.058333
-      },
-      "in_target": true
-    },
-    {
-      "symbol": "VLUE",
-      "qty": 8.0,
-      "market_value": 1479.6,
-      "actual_weight_pct": 5.14,
-      "target_weight_pct": 5.83,
-      "drift_pct": -0.7,
+      "drift_pct": -0.29,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -147,12 +135,24 @@
     {
       "symbol": "XLK",
       "qty": 9.0,
-      "market_value": 1473.66,
+      "market_value": 1475.1,
       "actual_weight_pct": 5.12,
       "target_weight_pct": 0.0,
       "drift_pct": 5.12,
       "sleeves": {},
       "in_target": false
+    },
+    {
+      "symbol": "VLUE",
+      "qty": 8.0,
+      "market_value": 1473.2,
+      "actual_weight_pct": 5.11,
+      "target_weight_pct": 5.83,
+      "drift_pct": -0.72,
+      "sleeves": {
+        "rotation": 0.058333
+      },
+      "in_target": true
     },
     {
       "symbol": "XLP",
@@ -176,9 +176,9 @@
     "last_rebalance_date": "2026-10-30"
   },
   "health": {
-    "last_run_utc": "2026-12-02T11:58:48.888697+00:00",
+    "last_run_utc": "2026-12-02T12:40:56.609464+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-02 06:58 -05:00 (next open 2026-12-02 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
+    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-02 07:40 -05:00 (next open 2026-12-02 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
     "price_source": "alpaca-iex",
     "expected_symbols": [
       "XLE",
