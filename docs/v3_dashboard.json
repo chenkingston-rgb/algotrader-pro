@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-03T16:04:51.256978+00:00",
+  "generated_at": "2026-12-03T16:53:25.206581+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1003.6,
-  "total_pnl_pct": -3.35,
+  "total_pnl": -987.63,
+  "total_pnl_pct": -3.3,
   "account": {
-    "equity": 28923.28,
+    "equity": 28939.25,
     "cash": 88.09,
-    "invested": 28835.19,
+    "invested": 28851.02,
     "invested_pct": 99.7,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -5.92,
+    "drawdown_pct": -5.87,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 21.08,
-    "distance_to_kill_pct": 24.08,
+    "distance_to_halt_pct": 21.13,
+    "distance_to_kill_pct": 24.13,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -63,10 +63,10 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9431.24,
-      "actual_weight_pct": 32.61,
+      "market_value": 9431.94,
+      "actual_weight_pct": 32.59,
       "target_weight_pct": 33.33,
-      "drift_pct": -0.73,
+      "drift_pct": -0.74,
       "sleeves": {
         "gated_qqq": 0.333333
       },
@@ -75,7 +75,7 @@
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5170.39,
+      "market_value": 5174.12,
       "actual_weight_pct": 17.88,
       "target_weight_pct": 20.0,
       "drift_pct": -2.12,
@@ -87,7 +87,7 @@
     {
       "symbol": "BIL",
       "qty": 42.0,
-      "market_value": 3838.9,
+      "market_value": 3839.01,
       "actual_weight_pct": 13.27,
       "target_weight_pct": 10.0,
       "drift_pct": 3.27,
@@ -99,10 +99,10 @@
     {
       "symbol": "AGG",
       "qty": 40.0,
-      "market_value": 3806.79,
-      "actual_weight_pct": 13.16,
+      "market_value": 3806.6,
+      "actual_weight_pct": 13.15,
       "target_weight_pct": 13.33,
-      "drift_pct": -0.17,
+      "drift_pct": -0.18,
       "sleeves": {
         "balanced": 0.133333
       },
@@ -111,10 +111,10 @@
     {
       "symbol": "VLUE",
       "qty": 9.0,
-      "market_value": 1676.07,
-      "actual_weight_pct": 5.79,
+      "market_value": 1681.2,
+      "actual_weight_pct": 5.81,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.04,
+      "drift_pct": -0.02,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -123,10 +123,10 @@
     {
       "symbol": "XLE",
       "qty": 26.0,
-      "market_value": 1640.21,
-      "actual_weight_pct": 5.67,
+      "market_value": 1644.76,
+      "actual_weight_pct": 5.68,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.16,
+      "drift_pct": -0.15,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -135,7 +135,7 @@
     {
       "symbol": "XLP",
       "qty": 18.0,
-      "market_value": 1639.62,
+      "market_value": 1641.96,
       "actual_weight_pct": 5.67,
       "target_weight_pct": 5.83,
       "drift_pct": -0.16,
@@ -147,10 +147,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1631.97,
+      "market_value": 1631.43,
       "actual_weight_pct": 5.64,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.19,
+      "drift_pct": -0.2,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -166,9 +166,9 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-03T16:04:51.256978+00:00",
+    "last_run_utc": "2026-12-03T16:53:25.206581+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Rebalanced [v3.0-ensemble]: regime=ON | A(rotation)={'XLE': 0.175, 'XLV': 0.175, 'VLUE': 0.175, 'XLP': 0.175, 'BIL': 0.3} | B(gated_qqq)={'QQQ': 1.0} | C(balanced)={'SPY': 0.6, 'AGG': 0.4} | combined={'AGG': 0.1333, 'BIL': 0.1, 'QQQ': 0.3333, 'SPY': 0.2, 'VLUE': 0.0583, 'XLE': 0.0583, 'XLP': 0.0583, 'XLV': 0.0583} | sells=['XLK', 'BIL'] buys=['XLE', 'XLV', 'VLUE', 'XLP', 'QQQ', 'SPY', 'AGG', 'BIL']",
+    "last_run_detail": "Not a rebalance day. No-op.",
     "price_source": "alpaca-iex",
     "expected_symbols": [
       "XLE",
