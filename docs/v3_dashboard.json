@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-06T23:00:59.814821+00:00",
+  "generated_at": "2026-12-07T16:35:54.899129+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1256.77,
-  "total_pnl_pct": -4.2,
+  "total_pnl": -1520.05,
+  "total_pnl_pct": -5.08,
   "account": {
-    "equity": 28670.11,
+    "equity": 28406.83,
     "cash": 107.21,
-    "invested": 28562.9,
-    "invested_pct": 99.63,
+    "invested": 28299.63,
+    "invested_pct": 99.62,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -6.75,
+    "drawdown_pct": -7.6,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 20.25,
-    "distance_to_kill_pct": 23.25,
+    "distance_to_halt_pct": 19.4,
+    "distance_to_kill_pct": 22.4,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -63,10 +63,10 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9161.74,
-      "actual_weight_pct": 31.96,
+      "market_value": 9000.04,
+      "actual_weight_pct": 31.68,
       "target_weight_pct": 33.33,
-      "drift_pct": -1.37,
+      "drift_pct": -1.65,
       "sleeves": {
         "gated_qqq": 0.333333
       },
@@ -75,10 +75,10 @@
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5096.56,
-      "actual_weight_pct": 17.78,
+      "market_value": 5041.81,
+      "actual_weight_pct": 17.75,
       "target_weight_pct": 20.0,
-      "drift_pct": -2.22,
+      "drift_pct": -2.25,
       "sleeves": {
         "balanced": 0.2
       },
@@ -87,10 +87,10 @@
     {
       "symbol": "BIL",
       "qty": 42.0,
-      "market_value": 3840.48,
-      "actual_weight_pct": 13.4,
+      "market_value": 3840.69,
+      "actual_weight_pct": 13.52,
       "target_weight_pct": 10.0,
-      "drift_pct": 3.4,
+      "drift_pct": 3.52,
       "sleeves": {
         "rotation": 0.1
       },
@@ -99,22 +99,22 @@
     {
       "symbol": "AGG",
       "qty": 40.0,
-      "market_value": 3823.2,
-      "actual_weight_pct": 13.34,
+      "market_value": 3824.2,
+      "actual_weight_pct": 13.46,
       "target_weight_pct": 13.33,
-      "drift_pct": 0.01,
+      "drift_pct": 0.13,
       "sleeves": {
         "balanced": 0.133333
       },
       "in_target": true
     },
     {
-      "symbol": "VLUE",
-      "qty": 9.0,
-      "market_value": 1669.68,
-      "actual_weight_pct": 5.82,
+      "symbol": "XLP",
+      "qty": 18.0,
+      "market_value": 1665.63,
+      "actual_weight_pct": 5.86,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.01,
+      "drift_pct": 0.03,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -123,22 +123,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1668.42,
-      "actual_weight_pct": 5.82,
+      "market_value": 1662.84,
+      "actual_weight_pct": 5.85,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.01,
-      "sleeves": {
-        "rotation": 0.058333
-      },
-      "in_target": true
-    },
-    {
-      "symbol": "XLP",
-      "qty": 18.0,
-      "market_value": 1667.16,
-      "actual_weight_pct": 5.81,
-      "target_weight_pct": 5.83,
-      "drift_pct": -0.02,
+      "drift_pct": 0.02,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -147,10 +135,22 @@
     {
       "symbol": "XLE",
       "qty": 26.0,
-      "market_value": 1635.66,
-      "actual_weight_pct": 5.71,
+      "market_value": 1632.54,
+      "actual_weight_pct": 5.75,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.12,
+      "drift_pct": -0.08,
+      "sleeves": {
+        "rotation": 0.058333
+      },
+      "in_target": true
+    },
+    {
+      "symbol": "VLUE",
+      "qty": 9.0,
+      "market_value": 1631.88,
+      "actual_weight_pct": 5.74,
+      "target_weight_pct": 5.83,
+      "drift_pct": -0.09,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -158,17 +158,17 @@
     }
   ],
   "schedule": {
-    "days_since_last_rebalance": 3,
+    "days_since_last_rebalance": 4,
     "rebalance_overdue": false,
     "cadence": "last trading session of each month",
     "next_rebalance": "2026-12-31",
-    "days_to_next_rebalance": 25,
+    "days_to_next_rebalance": 24,
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-06T23:00:59.814821+00:00",
+    "last_run_utc": "2026-12-07T16:35:54.899129+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Intraday snapshot (market closed) \u2014 equity, cash and positions refreshed from Alpaca; target weights and regime unchanged since the last rebalance.",
+    "last_run_detail": "Intraday snapshot \u2014 equity, cash and positions refreshed from Alpaca; target weights and regime unchanged since the last rebalance.",
     "price_source": "alpaca (intraday snapshot, no signal recompute)",
     "expected_symbols": [
       "XLE",
