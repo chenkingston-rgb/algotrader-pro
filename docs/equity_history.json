@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:17:21+00:00",
+  "generated_at": "2026-12-11T21:39:41+00:00",
   "deposit_basis": 29926.88,
   "v3_start": "2026-08-02",
   "note": "Pre-2026-08-02 points come from the retired v9.x intraday engine on this same account (101 trades, profit factor 0.79, -$715). They are real money and are shown for continuity, separated by a divider \u2014 the two eras are different strategies, not one record.",
@@ -4767,6 +4767,16 @@
       "phase": "v3.0 ensemble",
       "pnl_vs_deposits": -2039.84,
       "pnl_vs_deposits_pct": -6.82
+    },
+    {
+      "ts": "2026-12-11T21:39:40+00:00",
+      "date": "2026-12-11",
+      "equity": 28105.87,
+      "cash": 107.21,
+      "positions": 8,
+      "phase": "v3.0 ensemble",
+      "pnl_vs_deposits": -1821.01,
+      "pnl_vs_deposits_pct": -6.08
     }
   ],
   "daily": [
@@ -6265,14 +6275,14 @@
       "pnl_vs_deposits_pct": -6.17
     },
     {
-      "ts": "2026-12-11T08:17:20+00:00",
+      "ts": "2026-12-11T21:39:40+00:00",
       "date": "2026-12-11",
-      "equity": 27887.04,
+      "equity": 28105.87,
       "cash": 107.21,
       "positions": 8,
       "phase": "v3.0 ensemble",
-      "pnl_vs_deposits": -2039.84,
-      "pnl_vs_deposits_pct": -6.82
+      "pnl_vs_deposits": -1821.01,
+      "pnl_vs_deposits_pct": -6.08
     }
   ]
 }
