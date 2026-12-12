@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-12T07:50:29.862422+00:00",
+  "generated_at": "2026-12-12T08:31:19.421717+00:00",
   "deposit_basis": 29926.88,
   "total_pnl": -1851.42,
   "total_pnl_pct": -6.19,
@@ -153,10 +153,10 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-12T07:50:29.862422+00:00",
+    "last_run_utc": "2026-12-12T08:31:19.421717+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Not a rebalance day. No-op.",
-    "price_source": "alpaca-iex",
+    "last_run_detail": "Intraday snapshot (market closed) \u2014 equity, cash and positions refreshed from Alpaca; target weights and regime unchanged since the last rebalance.",
+    "price_source": "alpaca (intraday snapshot, no signal recompute)",
     "expected_symbols": [
       "XLE",
       "XLV",
