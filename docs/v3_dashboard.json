@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-21T22:14:45.785928+00:00",
+  "generated_at": "2026-12-21T22:44:20.277864+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1157.8,
+  "total_pnl": -1157.85,
   "total_pnl_pct": -3.87,
   "account": {
-    "equity": 28769.08,
+    "equity": 28769.03,
     "cash": 115.08,
-    "invested": 28654.0,
+    "invested": 28653.95,
     "invested_pct": 99.6,
     "position_count": 8
   },
@@ -59,20 +59,20 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9474.64,
-      "actual_weight_pct": 32.93,
+      "market_value": 9476.3,
+      "actual_weight_pct": 32.94,
       "target_weight_pct": 0.0,
-      "drift_pct": 32.93,
+      "drift_pct": 32.94,
       "sleeves": {},
       "in_target": false
     },
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5120.01,
-      "actual_weight_pct": 17.8,
+      "market_value": 5118.75,
+      "actual_weight_pct": 17.79,
       "target_weight_pct": 20.0,
-      "drift_pct": -2.2,
+      "drift_pct": -2.21,
       "sleeves": {
         "balanced": 0.2
       },
@@ -81,7 +81,7 @@
     {
       "symbol": "BIL",
       "qty": 42.0,
-      "market_value": 3846.38,
+      "market_value": 3846.37,
       "actual_weight_pct": 13.37,
       "target_weight_pct": 66.67,
       "drift_pct": -53.3,
@@ -116,7 +116,7 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1601.1,
+      "market_value": 1602.08,
       "actual_weight_pct": 5.57,
       "target_weight_pct": 0.0,
       "drift_pct": 5.57,
@@ -126,7 +126,7 @@
     {
       "symbol": "XLE",
       "qty": 26.0,
-      "market_value": 1576.76,
+      "market_value": 1575.34,
       "actual_weight_pct": 5.48,
       "target_weight_pct": 0.0,
       "drift_pct": 5.48,
@@ -153,7 +153,7 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-21T22:14:45.785928+00:00",
+    "last_run_utc": "2026-12-21T22:44:20.277864+00:00",
     "last_run_ok": true,
     "last_run_detail": "Not a rebalance day. No-op.",
     "price_source": "alpaca-iex",
