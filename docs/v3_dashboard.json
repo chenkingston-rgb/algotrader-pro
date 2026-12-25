@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-25T11:54:28.048575+00:00",
+  "generated_at": "2026-12-25T19:27:26.000685+00:00",
   "deposit_basis": 29926.88,
   "total_pnl": -907.83,
   "total_pnl_pct": -3.03,
@@ -28,11 +28,11 @@
     "on": true,
     "ticker": "SPY",
     "ma_window": 200,
-    "close": 734.48,
-    "ma": 732.48,
-    "gap_pct": 0.27,
+    "close": 740.08,
+    "ma": 732.83,
+    "gap_pct": 0.99,
     "label": "RISK-ON",
-    "as_of": "2026-12-23"
+    "as_of": "2026-12-24"
   },
   "sleeves": {
     "rotation": {
@@ -66,7 +66,7 @@
       "market_value": 9531.76,
       "actual_weight_pct": 32.85,
       "target_weight_pct": 33.33,
-      "drift_pct": -0.48,
+      "drift_pct": -0.49,
       "sleeves": {
         "gated_qqq": 0.333333
       },
@@ -166,10 +166,10 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-25T11:54:28.048575+00:00",
+    "last_run_utc": "2026-12-25T19:27:26.000685+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Intraday snapshot (market closed) \u2014 equity, cash and positions refreshed from Alpaca; target weights and regime unchanged since the last rebalance.",
-    "price_source": "alpaca (intraday snapshot, no signal recompute)",
+    "last_run_detail": "Not a rebalance day. No-op.",
+    "price_source": "alpaca-iex",
     "expected_symbols": [
       "XLE",
       "XLV",
