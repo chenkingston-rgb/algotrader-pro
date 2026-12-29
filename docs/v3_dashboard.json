@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-29T21:34:25.804190+00:00",
+  "generated_at": "2026-12-29T21:55:13.503827+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1013.25,
-  "total_pnl_pct": -3.39,
+  "total_pnl": -1005.03,
+  "total_pnl_pct": -3.36,
   "account": {
-    "equity": 28913.63,
+    "equity": 28921.85,
     "cash": 157.53,
-    "invested": 28756.1,
+    "invested": 28764.32,
     "invested_pct": 99.46,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -5.96,
+    "drawdown_pct": -5.93,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 21.04,
-    "distance_to_kill_pct": 24.04,
+    "distance_to_halt_pct": 21.07,
+    "distance_to_kill_pct": 24.07,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -63,7 +63,7 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9440.48,
+      "market_value": 9443.14,
       "actual_weight_pct": 32.65,
       "target_weight_pct": 33.33,
       "drift_pct": -0.68,
@@ -75,10 +75,10 @@
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5151.86,
-      "actual_weight_pct": 17.82,
+      "market_value": 5152.21,
+      "actual_weight_pct": 17.81,
       "target_weight_pct": 20.0,
-      "drift_pct": -2.18,
+      "drift_pct": -2.19,
       "sleeves": {
         "balanced": 0.2
       },
@@ -99,10 +99,10 @@
     {
       "symbol": "AGG",
       "qty": 40.0,
-      "market_value": 3810.0,
-      "actual_weight_pct": 13.18,
+      "market_value": 3816.0,
+      "actual_weight_pct": 13.19,
       "target_weight_pct": 13.33,
-      "drift_pct": -0.16,
+      "drift_pct": -0.14,
       "sleeves": {
         "balanced": 0.133333
       },
@@ -111,7 +111,7 @@
     {
       "symbol": "XLE",
       "qty": 26.0,
-      "market_value": 1639.3,
+      "market_value": 1640.52,
       "actual_weight_pct": 5.67,
       "target_weight_pct": 5.83,
       "drift_pct": -0.16,
@@ -123,10 +123,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1639.11,
-      "actual_weight_pct": 5.67,
+      "market_value": 1637.1,
+      "actual_weight_pct": 5.66,
       "target_weight_pct": 5.83,
-      "drift_pct": -0.16,
+      "drift_pct": -0.17,
       "sleeves": {
         "rotation": 0.058333
       },
@@ -136,7 +136,7 @@
       "symbol": "VLUE",
       "qty": 9.0,
       "market_value": 1632.33,
-      "actual_weight_pct": 5.65,
+      "actual_weight_pct": 5.64,
       "target_weight_pct": 5.83,
       "drift_pct": -0.19,
       "sleeves": {
@@ -148,7 +148,7 @@
       "symbol": "XLP",
       "qty": 18.0,
       "market_value": 1606.32,
-      "actual_weight_pct": 5.56,
+      "actual_weight_pct": 5.55,
       "target_weight_pct": 5.83,
       "drift_pct": -0.28,
       "sleeves": {
@@ -166,7 +166,7 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-29T21:34:25.804190+00:00",
+    "last_run_utc": "2026-12-29T21:55:13.503827+00:00",
     "last_run_ok": true,
     "last_run_detail": "Not a rebalance day. No-op.",
     "price_source": "alpaca-iex",
