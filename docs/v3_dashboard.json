@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "strategy_version": "v3.0-ensemble",
-  "generated_at": "2026-12-31T21:03:33.084234+00:00",
+  "generated_at": "2026-12-31T21:31:15.551735+00:00",
   "deposit_basis": 29926.88,
-  "total_pnl": -1382.06,
-  "total_pnl_pct": -4.62,
+  "total_pnl": -1406.29,
+  "total_pnl_pct": -4.7,
   "account": {
-    "equity": 28544.82,
+    "equity": 28520.59,
     "cash": 157.53,
-    "invested": 28387.29,
+    "invested": 28363.06,
     "invested_pct": 99.45,
     "position_count": 8
   },
   "risk": {
     "peak_equity": 30744.85,
-    "drawdown_pct": -7.16,
+    "drawdown_pct": -7.23,
     "halt_threshold_pct": -27.0,
     "kill_threshold_pct": -30.0,
-    "distance_to_halt_pct": 19.84,
-    "distance_to_kill_pct": 22.84,
+    "distance_to_halt_pct": 19.77,
+    "distance_to_kill_pct": 22.77,
     "halt_active": false,
     "kill_switch_active": false,
     "backtested_max_drawdown_pct": -21.5,
@@ -59,17 +59,17 @@
     {
       "symbol": "QQQ",
       "qty": 14.0,
-      "market_value": 9278.78,
-      "actual_weight_pct": 32.51,
+      "market_value": 9267.58,
+      "actual_weight_pct": 32.49,
       "target_weight_pct": 0.0,
-      "drift_pct": 32.51,
+      "drift_pct": 32.49,
       "sleeves": {},
       "in_target": false
     },
     {
       "symbol": "SPY",
       "qty": 7.0,
-      "market_value": 5061.71,
+      "market_value": 5055.68,
       "actual_weight_pct": 17.73,
       "target_weight_pct": 20.0,
       "drift_pct": -2.27,
@@ -81,10 +81,10 @@
     {
       "symbol": "BIL",
       "qty": 42.0,
-      "market_value": 3839.01,
-      "actual_weight_pct": 13.45,
+      "market_value": 3839.61,
+      "actual_weight_pct": 13.46,
       "target_weight_pct": 66.67,
-      "drift_pct": -53.22,
+      "drift_pct": -53.2,
       "sleeves": {
         "rotation": 0.333333,
         "gated_qqq": 0.333333
@@ -94,10 +94,10 @@
     {
       "symbol": "AGG",
       "qty": 40.0,
-      "market_value": 3778.4,
+      "market_value": 3777.2,
       "actual_weight_pct": 13.24,
       "target_weight_pct": 13.33,
-      "drift_pct": -0.1,
+      "drift_pct": -0.09,
       "sleeves": {
         "balanced": 0.133333
       },
@@ -106,7 +106,7 @@
     {
       "symbol": "XLE",
       "qty": 26.0,
-      "market_value": 1631.76,
+      "market_value": 1632.02,
       "actual_weight_pct": 5.72,
       "target_weight_pct": 0.0,
       "drift_pct": 5.72,
@@ -116,10 +116,10 @@
     {
       "symbol": "XLV",
       "qty": 9.0,
-      "market_value": 1616.94,
-      "actual_weight_pct": 5.66,
+      "market_value": 1612.8,
+      "actual_weight_pct": 5.65,
       "target_weight_pct": 0.0,
-      "drift_pct": 5.66,
+      "drift_pct": 5.65,
       "sleeves": {},
       "in_target": false
     },
@@ -136,7 +136,7 @@
     {
       "symbol": "XLP",
       "qty": 18.0,
-      "market_value": 1582.2,
+      "market_value": 1579.68,
       "actual_weight_pct": 5.54,
       "target_weight_pct": 0.0,
       "drift_pct": 5.54,
@@ -153,9 +153,9 @@
     "last_rebalance_date": "2026-12-03"
   },
   "health": {
-    "last_run_utc": "2026-12-31T21:03:33.084234+00:00",
+    "last_run_utc": "2026-12-31T21:31:15.551735+00:00",
     "last_run_ok": true,
-    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-31 16:03 -05:00 (next open 2027-01-04 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
+    "last_run_detail": "Rebalance DEFERRED \u2014 Market is CLOSED at 2026-12-31 16:31 -05:00 (next open 2027-01-04 09:30 -05:00). Refusing to submit orders \u2014 they would sit unfilled and roll into the next session on stale prices. The rebalance will be caught up automatically.",
     "price_source": "alpaca-iex",
     "expected_symbols": [
       "XLE",
