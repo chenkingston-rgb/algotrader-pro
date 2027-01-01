@@ -5,18 +5,11 @@ This repository held the **v9.x multi-strategy intraday engine**. It is
 
 - Final code state: tag **`v9.1-final-sunset`** (commit `09d9a99`, 27 Jul 2026).
 - All trading workflows and engine scripts have been removed from `main`.
-- Historical logs are preserved in `logs_v9_archive/` for the record.
+- Live account records have been withdrawn from the published data feeds.
 
 ## Why it was retired
 
-An independent audit (Parts One–Seven) found the system had no statistically
-defensible edge and a negative live record: **101 trades between 29 Jun and
-21 Jul 2026 — 49% win rate, profit factor 0.79, −$715 realized**, a loss
-substantially explained by transaction costs alone at ~1,600 round-trips/year.
-Further audit rounds catalogued critical execution defects including a
-naked-stop window, an inverted RSI(2) position-size multiplier, a
-dimensionally miscalibrated volatility target, and a force-close that raised
-a TypeError on every invocation.
+A review found insufficient evidence of an edge after costs and several execution defects. Financial records are private.
 
 ## What replaced it
 

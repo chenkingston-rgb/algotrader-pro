@@ -50,6 +50,7 @@ export default function Dashboard() {
     return () => clearInterval(id);
   }, [load]);
 
+  if (data?.redacted) return <Shell><div role="status">Account reporting is private. No balances or holdings are published here.</div></Shell>;
   if (loading) return <Shell><p className="text-slate-400">Loading…</p></Shell>;
 
   if (err && !data)

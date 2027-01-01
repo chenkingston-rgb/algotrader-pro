@@ -20,58 +20,9 @@ AlgoTrader Pro is an automated equity trading system running on **Alpaca (LIVE)*
 
 ---
 
-## 2. CURRENT ACCOUNT STATE (as of Jul 23 23:10 ET)
+## Historical account records
 
-| Metric | Value |
-|--------|-------|
-| Equity | $29,543.19 |
-| Cash | $23,479.50 |
-| Deposit basis | $28,781.89 (total deposits, all-time) |
-| Trading P&L | +$761.30 (equity - basis) |
-| Peak equity | $29,801.07 |
-| Drawdown | 0.87% |
-| Kill switch | Inactive (threshold: 25% drawdown) |
-
-### Open Positions (3)
-| Symbol | Strategy | Qty | Entry | Current | UPL | UPL% | Stop |
-|--------|----------|-----|-------|---------|-----|------|------|
-| BAC | macd_crossover (daily) | 47 | $61.79 | $61.27 | -$24.33 | -0.85% | $59.38 |
-| CVX | triple_ema (daily) | 15 | $196.26 | $194.80 | -$21.90 | -0.85% | $189.13 |
-| HIMS | triple_ema (daily) | 8 | $35.36 | $32.75 | -$20.86 | -7.37% | $30.31 |
-
-**WARNING: HIMS is the highest risk position** — 7.37% underwater, stop at $30.31. A further 7% drop triggers the stop for a ~$40 loss.
-
-### Today's Closed Trade
-| Symbol | Strategy | Entry | Exit | Qty | P&L | Hold | Result |
-|--------|----------|-------|------|-----|-----|------|--------|
-| XLB | bollinger_bands_15m (intraday) | $50.18 | $50.27 | 58 | +$5.41 | 210 min | WIN |
-
-This was the **first successful intraday Bollinger trade** post FIX-W — validates the entire FIX-U + FIX-T + FIX-W pipeline.
-
----
-
-## 3. PERFORMANCE HISTORY
-
-### Pre-Fix Era (Jun 29 - Jul 21, 101 closed trades)
-- **Win rate:** 49% (49W / 52L)
-- **Total P&L:** -$715.46
-- **Avg win:** +$53.59 | **Avg loss:** -$64.26
-- **Profit factor:** 0.79 (for every $1 profit, lost $1.27)
-- **Biggest wins:** HOOD +$425, AMAT +$415, SNOW +$233, PANW +$136, XLE +$133
-- **Biggest losses:** HOOD -$450, AMAT -$371, SNOW -$305, PANW -$246, PANW -$199
-- **Root cause of losses:** Catastrophic single-trade risk management failures (positions held too long, wrong symbols, no stops), NOT signal quality. The 49% win rate proves signals have moderate edge.
-
-### Post-Fix Era (Jul 22+, 1 closed trade + 3 open)
-- XLB: +$5.41 (closed, WIN)
-- BAC/CVX/HIMS: -$67 total unrealized (still open)
-- **Sample size too small to judge** — need 30-50 post-fix trades for meaningful statistics
-
-### Honest Assessment of Strategy Quality
-- The underlying strategies (Bollinger, MACD, EMA, momentum ROC, RSI mean-reversion) are **textbook strategies with moderate edge** — 49% win rate is real, not noise
-- The week of fixes was **90% infrastructure/risk management, 10% signal tuning** — it fixed broken execution paths, not strategy alpha
-- **The real test starts now:** with correct signal generation (FIX-U), correct pool routing (FIX-T), correct execution (FIX-W), and proper risk management (FIX-H/L/M/J), the next 30-50 trades will show whether the strategy algorithms themselves are viable or need to evolve
-
----
+Account snapshots, trades and financial performance are private. The following implementation notes describe a retired engine.
 
 ## 4. ALL DEPLOYED FIXES (chronological)
 
@@ -159,7 +110,6 @@ EOD_EXIT_HOUR = 15, EOD_EXIT_MIN = 0  # 3:00pm ET forced exit for intraday
 
 ## 6. CRITICAL RULES (NEVER VIOLATE)
 
-1. **Deposit exclusion:** The ~$1,002 equity jump on July 13 SGT (July 14 ET) is a DEPOSIT, not trading profit. Deposit-adjusted basis = **$28,781.89**. Trading P&L = equity - $28,781.89. This applies to ALL performance reports, equity curves, Sharpe calculations — forever.
 
 2. **Kill switch:** 25% trailing drawdown from peak_equity (persisted in `live_baseline.json`) halts all new buys. Peak equity survives across runs.
 
@@ -191,7 +141,6 @@ EOD_EXIT_HOUR = 15, EOD_EXIT_MIN = 0  # 3:00pm ET forced exit for intraday
 **Fix:** User needs to add `workflow` scope to GitHub PAT at https://github.com/settings/tokens. Updated workflow files are ready locally.
 
 ### Potential Concerns
-1. **HIMS position:** -7.37% unrealized, stop at $30.31. Monitor closely.
 2. **Strategy trade log incomplete:** Only 14 entries in `strategy_trade_log.json` — the engine's trade logging has gaps (46 orders unaccounted). The full order history is available via Alpaca API.
 3. **Signal log truncation:** `signals_history.json` is capped at 500 entries (rolling window). During high-signal days, morning signals get pushed out. Consider increasing `MAX_SIGNALS_HISTORY`.
 4. **Engine version in baseline:** `live_baseline.json` may show stale `engine_version` (v8.4-FIX-K) even though engine is running v9.1. The version string update in the baseline may not be firing correctly.
@@ -244,7 +193,6 @@ signals = gh_json('logs/signals_history.json')
 ## 10. WHAT NEEDS TO HAPPEN NEXT
 
 ### Immediate (next 1-2 days)
-1. **Monitor HIMS** — if it drops below $30.31, the stop fires for a ~$40 loss. If it recovers, the FIX-L breakeven upgrade should lock in profit once price exceeds $35.36 + 1xATR.
 2. **Watch for first full post-fix trading day** — FIX-W was deployed at 23:14 SGT Jul 23 (11:14am ET). The next full US trading day (Jul 24) will be the first complete session with the fix active. Expect Bollinger intraday signals on XLB/XLP/XLC/TSM to actually execute.
 3. **Verify trailing stop behavior** — Confirm FIX-L breakeven upgrade fires correctly on BAC/CVX/HIMS if they move into profit.
 
@@ -306,7 +254,6 @@ For any AI agent resuming this project, run these checks at the start of each se
 | Weekly cap | Max 3 intraday entries per symbol per week (FIX-J) |
 | Session ban | Same-day re-entry blocked after stop-loss fill (FIX-J) |
 | Cross-strategy guard | FIX-O: strategy X can't close strategy Y's position |
-| Deposit basis | $28,781.89 — total capital deposited, excludes Jul 14 $1,002 deposit from P&L |
 
 ---
 
